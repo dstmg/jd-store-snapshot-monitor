@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "exceljs": "^4.4.0",
+    "jsdom": "^29.1.1",
+    "jszip": "^3.10.1"
+  },
+  "private": true,
+  "scripts": {
+    "test": "node --test jd-layout.cjs jd-pager.cjs jd-scope.cjs features.cjs"
+  }
+}
