@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "运营之旅 · 京东监控",
-  "version": "0.4.2",
+  "version": "0.4.10",
   "description": "京东店铺列表自动翻页、范围记录、断点续采、评价变化与本轮报告；不进入商品详情。",
   "icons": {
     "16": "icons/icon16.png",

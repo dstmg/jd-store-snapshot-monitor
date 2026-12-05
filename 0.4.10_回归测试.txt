@@ -1,0 +1,147 @@
+✔ real XLSX contains embedded image, literal text, numeric zero and failed-image row (75.4532ms)
+✔ materials ZIP embeds successful files and reports failed/missing assets without inventing details (5.1168ms)
+✔ comparison uses exactly observed rows, handles zero price and never calls missing items off-shelf (1.0357ms)
+✔ share text extracts multiple long/short links, trims punctuation and handles a bare share URL (0.3863ms)
+✔ resource relay validates CDN boundary, rejects HTML and enforces byte limit (16.5219ms)
+✔ JD short links remain explicitly disabled and never perform network requests (0.8443ms)
+✔ cancelled export does not convert cancellation into hundreds of image failures (0.4354ms)
+✔ JD Excel exports a separate comment column and never relabels sales as comments (23.3175ms)
+✔ scope metadata travels with Excel export without inventing unknown fields (12.6406ms)
+✔ no-quote exports remain empty numeric prices with reason and original regional notice (11.431ms)
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+✔ shipping build starts empty and has an independent JD-only manifest (301.4246ms)
+✔ wide navigation and preview status use the common design without inventing metrics (74.9038ms)
+✔ platform operations cannot collect or queue before adapter verification (54.4397ms)
+✔ collection buttons disabled and local navigation remains usable (52.0706ms)
+✔ empty settings and detail entry do not throw or modify the data shape (77.6749ms)
+✔ JD card parser separates comments and sales, uses displayed price and canonical links (94.6865ms)
+✔ manual page collection persists current page only and repeat clicks do not append (105.5013ms)
+✔ changing price during settle does not persist an intermediate or empty price (109.6369ms)
+✔ manual page two does not mark page one missing products off shelf (106.1717ms)
+✔ full automatic integration saves each page once and finishes with unique count (221.2463ms)
+✔ overlapping products across pages produce one snapshot and unique totals (211.5796ms)
+✔ JD settings do not promise sales, share import or a working daily schedule (48.4237ms)
+✔ exports carry comments separately and automatic round comparison contains all observed pages (60.9222ms)
+✔ JD link recognition rejects other platforms and backup import cannot mix them (32.8281ms)
+✔ JD CDN shard or thumbnail size change is not a different cover image (27.3267ms)
+✔ JD view_search category number maps via verified branded shop link, not vendor number (28.1745ms)
+✔ JD view_search refuses missing or ambiguous store identity (33.9288ms)
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+✔ background visibility never pauses or duplicates an active paginated capture (209.742ms)
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+✔ resume pressed while pause is still finishing queues one runner after cleanup (274.2616ms)
+✔ comment changes are independent of sales, exclude unknown values and reset baseline across scope (146.2408ms)
+✔ run report separates observed cards, unique archives and explicitly missing pages (210.7733ms)
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+✔ refresh with pending next page does not recapture from first page (147.7682ms)
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+✔ changed region cannot resume previous collection task (118.0742ms)
+✔ same-page comparisons with unknown fields require explicit confirmation tied to selected pair (75.0254ms)
+✔ report and comparison controls render through the real navigation with unknown scope disclosure (268.0953ms)
+✔ explicit no-quote cards do not block automatic paging and never become zero (179.4724ms)
+✔ missing title yields explicit audit, partial save, no next click and recoverable same-page retry (295.0259ms)
+✔ duplicate cards are counted separately without false missing-product warnings (45.0584ms)
+✔ conflicting same-ID prices remain unresolved instead of choosing an arbitrary price (49.2152ms)
+✔ regional stock text is preserved without inventing inventory or nationwide off-shelf state (53.7854ms)
+✔ blank price is still loading, while a genuine zero remains a valid quote (43.6375ms)
+✔ hidden no-quote text does not turn a loading card into an explicit no-quote record (40.8323ms)
+✔ hidden alternative prices do not cause a false conflicting-price diagnosis (38.0238ms)
+✔ manual partial capture shows unresolved reasons in completion feedback (58.6657ms)
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+[京东快照监控] v0.4.10 已注入 https://mall.jd.com/index-10000.html
+✔ current store button saves a newly visited shop without auto paging (69.0186ms)
+✔ current store button stays disabled on unrecognized pages (50.2673ms)
+✔ another shop result is explicitly labelled as previous collection (63.0159ms)
+✔ manual current-page capture also works in a hidden tab (59.2367ms)
+✔ manual capture survives background transition during settle (51.6592ms)
+✔ manual capture refuses a scope change while prices remain identical (57.7365ms)
+✔ clear cannot race with a current-page capture (88.8591ms)
+✔ actual public Corou page resolves full numeric list route via branded shop link (103.5549ms)
+✔ full list URL enables current store entry and captures under true shop identity (67.2891ms)
+✔ resuming a changed saved page retains archives and advances with a dynamic-range warning (221.8198ms)
+✔ hidden tab can start pagination while manual pause remains effective (109.0891ms)
+✔ real Jiamai rendered React cards parse visible title, displayed price and image without confusing crossed price (105.5423ms)
+✔ products and collection records keep feedback inside their scrolling content and reports collapsed (32.0337ms)
+✔ next-page click runs the page handler while cancelling javascript URL default navigation (29.9257ms)
+✔ next-page default cancellation does not leak to later user clicks (26.5587ms)
+✔ saves before one next click, then finishes only on explicit last-page marker (3.4771ms)
+✔ page number changes before cards: waits for different stable product IDs (0.4733ms)
+✔ loading timeout pauses without saving stale page two or repeating clicks (0.5581ms)
+✔ storage failure forbids clicking next (0.3025ms)
+✔ pause during inter-page wait forbids next click and keeps saved progress (0.3697ms)
+✔ validation and changed store stop before capture or navigation (0.432ms)
+✔ unknown paginator never implies completion (0.2766ms)
+✔ resume skips saved page and does not duplicate its snapshots (0.271ms)
+✔ batch cap pauses before another click (0.2737ms)
+✔ null prices never become zero or persisted empty page (0.3638ms)
+✔ lazy prices are warmed before stable snapshot and before any next click (1.043ms)
+✔ default additional inter-page interval is fifteen seconds after page save (0.2126ms)
+✔ pause cancels a throttled unresolved wait and reason remains latched after foreground return (0.1875ms)
+✔ cancelled delay releases listener once even if its original timer later resolves (0.0983ms)
+✔ scope change during inter-page wait stops before any next click (0.1483ms)
+✔ explicit no-quote state continues but unidentified cards pause after partial save (0.2308ms)
+✔ changed saved page can reconcile explicitly and advance without losing older IDs (0.2264ms)
+✔ revisit save failure never advances the paginator (0.1478ms)
+✔ scroll mode saves cumulative additions and ends only on explicit end marker (0.2695ms)
+✔ scroll mode without growth or explicit end pauses instead of claiming completion (0.2314ms)
+✔ scroll mode save failure never scrolls (0.2337ms)
+✔ scope keeps public region/sort/filter and excludes credentials and tracking (109.3063ms)
+✔ pagination alone does not change context fingerprint (14.2428ms)
+✔ region, active sort and price filter each invalidate prior scope (31.7175ms)
+✔ unknown region and sort stay unknown rather than borrowing country selector (6.6563ms)
+✔ visible page bound and compressed ranges do not invent saved pages (12.772ms)
+✔ refreshed first page points to pending page and never silently starts over (0.3191ms)
+✔ paused before next click accepts last saved page or immediately next page (0.1097ms)
+✔ decorative hover or sticky classes do not masquerade as sorting changes (8.9649ms)
+✔ partially saved first page cannot be bypassed by resuming on a later page (0.3158ms)
+ℹ tests 89
+ℹ suites 0
+ℹ pass 89
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6310.0749
